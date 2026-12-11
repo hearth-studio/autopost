@@ -6,12 +6,14 @@
 
 Scheduled and repeating posts for Discord servers. Set up announcements, reminders and weekly check-ins once, and autopost sends them on time: once, every day, every week, every month, or every few hours. Write the message in a pop-up, pick a role to ping, and pause, edit or test any post whenever you like.
 
+**[Add autopost to your server](https://discord.com/oauth2/authorize?client_id=1580794544793067697)**
+
 Built with discord.js v14 and TypeScript.
 
 ## Run it
 
 1. `npm install`
-2. Copy `.env.example` to `.env` and fill in `DISCORD_TOKEN` and `CLIENT_ID` (and `GUILD_ID` for a test server).
+2. Copy the bot token (Developer Portal → Bot → Reset Token), then run `scripts/setup-env.sh` to write `.env`. Or copy `.env.example` to `.env` and fill it in by hand.
 3. `npm run deploy` registers commands.
 4. `npm run dev` starts the bot with auto-reload.
 
